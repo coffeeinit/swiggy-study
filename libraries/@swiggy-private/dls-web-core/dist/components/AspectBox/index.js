@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("styled-components");function a(e){return e&&"object"==typeof e&&"default"in e?e:{default:e}}var i=a(e),o=a(t);const l=o.default.div(({aspectRatio:e})=>({position:"relative","&:before":{content:'""',height:0,display:"block",paddingTop:`calc(1/${e}* 100%)`}})),c=o.default.div({position:"absolute",top:0,left:0,width:"100%",height:"100%"});exports.AspectBox=({aspectRatio:e,className:t,children:a})=>i.default.createElement(l,{aspectRatio:e,className:t},i.default.createElement(c,null,a));
+//# sourceMappingURL=index.js.map

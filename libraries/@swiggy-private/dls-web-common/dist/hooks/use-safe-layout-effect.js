@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("../utils/dom.js");function r(e){if(e&&"object"==typeof e&&"default"in e)return e;var t=Object.create(null);return e&&Object.keys(e).forEach(function(r){if("default"!==r){var u=Object.getOwnPropertyDescriptor(e,r);Object.defineProperty(t,r,u.get?u:{enumerable:!0,get:function(){return e[r]}})}}),t.default=e,Object.freeze(t)}var u=r(e);const f=t.isBrowser?u.useLayoutEffect:u.useEffect;exports.useSafeLayoutEffect=f;
+//# sourceMappingURL=use-safe-layout-effect.js.map

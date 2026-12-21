@@ -1,0 +1,2 @@
+"use strict";exports.CART_ITEM_LIST_RENDERER_TEST_ID={CONTAINER:"cart-item-list-container",BRAND_LOGO:"cart-item-list-brand-logo",BODY_LEFT_ELEMENT:"cart-item-list-body-left-element",BODY_RIGHT_ELEMENT:"cart-item-list-body-right-element",INFO_ICON:"cart-item-list-info-icon",REMOVE_BUTTON:"cart-item-list-remove-button"},exports.DOWNLOAD_TEST_ID="download-btn";
+//# sourceMappingURL=DataTestIDs-BdPPVB2j.js.map

@@ -1,0 +1,2 @@
+"use strict";var t,e,o;exports.FABWidgetMode=void 0,(t=exports.FABWidgetMode||(exports.FABWidgetMode={})).MULTIPLE="FAB_WIDGET_MODE_MULTIPLE",t.SINGLE="FAB_WIDGET_MODE_SINGLE",t.INVALID="FAB_WIDGET_MODE_INVALID",exports.FABWidgetPlacement=void 0,(e=exports.FABWidgetPlacement||(exports.FABWidgetPlacement={})).BOTTOM_RIGHT="bottom-right",e.BOTTOM_LEFT="bottom-left",exports.FABWidgetAlignment=void 0,(o=exports.FABWidgetAlignment||(exports.FABWidgetAlignment={})).LEFT="left",o.RIGHT="right";
+//# sourceMappingURL=type.js.map

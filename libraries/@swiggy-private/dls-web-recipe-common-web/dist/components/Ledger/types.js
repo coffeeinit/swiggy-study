@@ -1,0 +1,2 @@
+"use strict";var e,s;exports.BusinessLine=void 0,(exports.BusinessLine||(exports.BusinessLine={})).ASSURE="ASSURE",exports.LedgerVariant=void 0,(e=exports.LedgerVariant||(exports.LedgerVariant={})).DEFAULT="default",e.TOING_REWARDS="toing_rewards",exports.TransactionModes=void 0,(s=exports.TransactionModes||(exports.TransactionModes={})).DEBIT="DEBIT",s.CREDIT="CREDIT",s.BONUS="BONUS";
+//# sourceMappingURL=types.js.map

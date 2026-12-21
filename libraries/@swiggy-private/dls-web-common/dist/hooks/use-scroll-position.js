@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),r=require("../index-R-DpAIfL.js");require("../_commonjsHelpers-Bjf42z7h.js");exports.useScrollPosition=()=>{const[s,o]=e.useState(0),t=e.useCallback(()=>{o(window.pageYOffset)},[]),n=e.useMemo(()=>r.debounce(t,1),[t]);return e.useEffect(()=>(window.addEventListener("scroll",n),n(),()=>{n.cancel(),window.removeEventListener("scroll",n)}),[n]),s};
+//# sourceMappingURL=use-scroll-position.js.map

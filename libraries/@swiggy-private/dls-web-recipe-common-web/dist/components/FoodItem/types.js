@@ -1,0 +1,2 @@
+"use strict";var e,r,t;exports.RewardType=void 0,(e=exports.RewardType||(exports.RewardType={})).FREEBIE="Freebie",e.OTHERS="Other",exports.TEXTS=void 0,(exports.TEXTS||(exports.TEXTS={})).FREE="Free",exports.VegClassifier=void 0,(r=exports.VegClassifier||(exports.VegClassifier={})).DEFAULT="DEFAULT",r.VEG="VEG",r.NONVEG="NONVEG",r.EGG="EGG",r.NOT_APPLICABLE="NOT_APPLICABLE",exports.HideOverlayBottonType=void 0,(t=exports.HideOverlayBottonType||(exports.HideOverlayBottonType={})).LEFT="left",t.RIGHT="right";
+//# sourceMappingURL=types.js.map

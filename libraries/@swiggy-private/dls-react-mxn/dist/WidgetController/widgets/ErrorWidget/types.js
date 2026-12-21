@@ -1,0 +1,2 @@
+"use strict";var E;exports.IErrorWidgetNavigationTypes=void 0,(exports.IErrorWidgetNavigationTypes||(exports.IErrorWidgetNavigationTypes={})).CLOSE_ERROR_POPUP="CLOSE_ERROR_POPUP",exports.ErrorMessageType=void 0,(E=exports.ErrorMessageType||(exports.ErrorMessageType={})).FULL_PAGE="ERROR_MESSAGE_TYPE_FULL_PAGE",E.TOAST="ERROR_MESSAGE_TYPE_TOAST",E.POPUP="ERROR_MESSAGE_TYPE_POPUP",E.HALF_CARD="ERROR_MESSAGE_TYPE_HALF_CARD";
+//# sourceMappingURL=types.js.map

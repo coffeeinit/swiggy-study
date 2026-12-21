@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("./use-safe-layout-effect.js");require("../utils/dom.js");exports.useSystemColorMode=()=>{const[r,s]=e.useState(void 0);return t.useSafeLayoutEffect(()=>{const e=window.matchMedia("(prefers-color-scheme: dark)"),t=()=>{s(e.matches?"dark":"light")};return t(),"function"==typeof e.addEventListener?(e.addEventListener("change",t),()=>{e.removeEventListener("change",t)}):"function"==typeof e.addListener?(e.addListener(t),()=>{e.removeListener(t)}):void 0},[]),r};
+//# sourceMappingURL=use-system-color-mode.js.map

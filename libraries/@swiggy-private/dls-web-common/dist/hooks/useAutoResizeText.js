@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),r=require("../index-R-DpAIfL.js");require("../_commonjsHelpers-Bjf42z7h.js");exports.useAutoResizeText=(t,s,u)=>{const c=e.useCallback(()=>{u&&t.current&&(t.current.style.height="0px",t.current.style.height=`${t.current.scrollHeight}px`)},[t,u]),i=e.useMemo(()=>r.debounce(c,50),[c]);e.useEffect(()=>{u&&i()},[s,i,u])};
+//# sourceMappingURL=useAutoResizeText.js.map

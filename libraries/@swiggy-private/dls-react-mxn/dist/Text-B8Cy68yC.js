@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("@swiggy-private/dls-web-core/dist/components/Text");function r(e){return e&&"object"==typeof e&&"default"in e?e:{default:e}}var a=r(e);const s={variant:"V2.hero.neutral.bold"};var i=a.default.memo((({text:e,attrs:r=s,style:i,as:n="div"})=>a.default.createElement(t.Text,Object.assign({as:n,style:i},r),e)));exports.Text=i;
+//# sourceMappingURL=Text-B8Cy68yC.js.map

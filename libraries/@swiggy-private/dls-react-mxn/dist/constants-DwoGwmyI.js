@@ -1,0 +1,2 @@
+"use strict";exports.ANALYTICS_EVENTS={IMPRESSION_FOOTER:"impression-footer-card",CLICK_FOOTER:"click-footer-card",CLICK_RX:"click-rx",IMPRESSION_RX:"impression-rx"},exports.CLOUDINARY={WIDTH:500},exports.DATA_TEST_IDS={CONTAINER:"cta-button-widget-container-{0}",CTA:"cta-button-widget",IMAGE:"dls-web-mxn-action-image",SIMILAR_DINEOUT_RESTAURANT_CARD:"similar-dineout-restaurant-card",ENTITY_TILE_LIST_CARD:"entity-tile-list-card"};
+//# sourceMappingURL=constants-DwoGwmyI.js.map

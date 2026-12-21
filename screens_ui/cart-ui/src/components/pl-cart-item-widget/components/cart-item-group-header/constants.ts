@@ -1,0 +1,1 @@
+export const GROUP_HEADER_ICON_CLOUDINARY_SIZE = 32;

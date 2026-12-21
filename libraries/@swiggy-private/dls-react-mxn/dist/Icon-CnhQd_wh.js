@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("@swiggy-private/dls-web-icons/dist/GenericIconWeb"),r=require("@swiggy-private/dls-web-icons/dist/web/generic/chevronRight/16");function n(e){return e&&"object"==typeof e&&"default"in e?e:{default:e}}var i=n(e),s=n(r);var c=i.default.memo((({name:r,attrs:n,style:c})=>{const a=e.useMemo((()=>"ChevronRight"===r?s.default:null),[r]);return a?i.default.createElement(t.GenericIcon,Object.assign({},n,{style:c,Icon:a,"data-testid":"text-btn-right-icon"})):null}));exports.Icon=c;
+//# sourceMappingURL=Icon-CnhQd_wh.js.map

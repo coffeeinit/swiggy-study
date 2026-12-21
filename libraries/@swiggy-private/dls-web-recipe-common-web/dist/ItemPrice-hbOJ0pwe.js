@@ -1,0 +1,5 @@
+"use strict";var e=require("react"),t=require("./helpers-B1ixRfLX.js"),i=require("styled-components"),r=require("@swiggy-private/dls-web-core/dist/components/Text");function n(e){return e&&"object"==typeof e&&"default"in e?e:{default:e}}var a=n(e),c=n(i);const s=c.default("div")(({isDiscountedPrice:e})=>Object.assign({minWidth:"45px",textAlign:"right",minHeight:"32px"},e&&{display:"flex",flexDirection:"column",justifyContent:"center",alignItems:"flex-end"})),l=c.default(r.Text)`
+    text-decoration: line-through;
+    opacity: 0.7;
+`,o=c.default(r.Text)(({theme:e,isDiscountedPrice:t})=>Object.assign({},!t&&{display:"flex",justifyContent:"flex-end",marginTop:e.spacing.xSmall})),u=(e,t)=>!(!t||!e)&&t<e;var d=e.memo(({price:e,finalPrice:i})=>a.default.createElement(s,{isDiscountedPrice:u(e,i)},u(e,i)&&a.default.createElement(l,{variant:"V2.caption.neutral.medium",color:"text_High_Emphasis"},`₹${t.priceInRupee(e)}`),a.default.createElement(o,{variant:"V2.body2.neutral.regular",color:"text_High_Emphasis",isDiscountedPrice:u(e,i)},`₹${t.priceInRupee(i)}`)));exports.ItemPrice=d;
+//# sourceMappingURL=ItemPrice-hbOJ0pwe.js.map

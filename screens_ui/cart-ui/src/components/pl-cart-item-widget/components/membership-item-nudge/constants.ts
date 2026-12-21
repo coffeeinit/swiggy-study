@@ -1,0 +1,4 @@
+export const MEMBERSHIP_LOGO_SIZE = "14px";
+export const MEMBERSHIP_LOGO_CLOUDINARY_SIZE = 28;
+export const MEMBERSHIP_LOCK_SIZE = "74px";
+export const MEMBERSHIP_LOCK_CLOUDINARY_SIZE = 148;

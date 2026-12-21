@@ -1,0 +1,2 @@
+"use strict";var t;exports.ITextDetailsAlign=void 0,(t=exports.ITextDetailsAlign||(exports.ITextDetailsAlign={})).ALIGNMENT_LEFT="ALIGNMENT_LEFT",t.ALIGNMENT_RIGHT="ALIGNMENT_RIGHT",t.ALIGNMENT_CENTER="ALIGNMENT_CENTER";const e={[exports.ITextDetailsAlign.ALIGNMENT_LEFT]:"left",[exports.ITextDetailsAlign.ALIGNMENT_RIGHT]:"right",[exports.ITextDetailsAlign.ALIGNMENT_CENTER]:"center"};exports.TextDetailsAlignToCSSMapper=e;
+//# sourceMappingURL=type.js.map

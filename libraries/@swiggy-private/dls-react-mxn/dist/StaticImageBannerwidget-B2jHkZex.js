@@ -1,0 +1,2 @@
+"use strict";var e=require("react"),t=require("./index.es-CVBgIZoZ.js");function i(e){return e&&"object"==typeof e&&"default"in e?e:{default:e}}var a=i(e);const r="100%",n="100%";var d=e.memo((({height:e=r,width:i=n,id:d})=>a.default.createElement("div",{style:{height:e,width:i},"data-testid":"get_swiggy_app_qr"},a.default.createElement("img",{alt:"Get the Swiggy App banner",style:{objectFit:"contain",height:"100%",width:"100%"},src:t.H(d)}))));exports.StaticImageBannerwidget=d;
+//# sourceMappingURL=StaticImageBannerwidget-B2jHkZex.js.map

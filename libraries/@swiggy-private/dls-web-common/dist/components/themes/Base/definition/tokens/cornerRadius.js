@@ -1,0 +1,2 @@
+"use strict";exports.CORNER_RADIUS={none:"0px",xxxSmall:"2px",xxSmall:"4px",xSmall:"8px",small:"12px",medium:"16px",large:"20px",xLarge:"24px",xxLarge:"30px",rounded:"50%",halfRounded:"1000px"},exports.SQUIRCLE_CORNER_RADIUS={none:"",xxxSmall:"",xxSmall:"12px",xSmall:"20px",small:"28px",medium:"36px",large:"44px",xLarge:"52px",xxLarge:"66px",rounded:"",halfRounded:""};
+//# sourceMappingURL=cornerRadius.js.map
